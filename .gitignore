@@ -1,0 +1,43 @@
+# Không đưa lên git: bí mật, dữ liệu cá nhân và mọi file app tự sinh ra khi dùng.
+# App tự tạo lại các thư mục cần thiết khi chạy (duong_dan.py).
+
+# Bí mật: proxy, API key, token Apify. Người khác nhập trong Cài đặt kết nối, app tự tạo .env.
+.env
+.env.*
+!env.example
+
+# Môi trường Python và hồ sơ Chrome (cookie, phiên đăng nhập)
+.venv/
+venv/
+chrome_profile/
+__pycache__/
+*.py[cod]
+
+# Dữ liệu cào, nhật ký chạy, báo cáo, lưu trữ
+du_lieu/
+runs/
+tuan/
+du_lieu_apify/
+*.xlsx
+*.log
+*_log.txt
+
+# Prompt app tự sinh theo tuần và prompt cũ (chỉ giữ prompt mẫu trong prompt/mau/)
+prompt/cau_truc/
+prompt/tuan/
+prompt/cu/
+cau_truc_*.json
+prompt_cau_truc_*.md
+prompt_tuan_*.md
+prompt_viet_lai_title_*.md
+prompt_listing_*.md
+phan_tich_title_*
+
+# File đóng gói gửi người khác, file tạm của hệ điều hành và trình soạn thảo
+*.zip
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+.claude/
